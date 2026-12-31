@@ -49,6 +49,19 @@
 ### 我的 — 個人待辦與偏好設定
 ![我的](assets/page-mine.svg)
 
+
+### 老闆一分鐘決策簡報與即時活動流
+![簡報與活動](assets/sub-brief.svg)
+
+### 制式洞察預警 — 風險先知道
+![制式洞察預警](assets/sub-insight.svg)
+
+### 調度模擬 — 任務怎麼分最快
+![調度模擬](assets/sub-dispatch.svg)
+
+### PR 審查等待 — 卡點在哪一目了然
+![審查等待](assets/sub-review.svg)
+
 ## 為什麼需要 GitBoard？
 
 專案一多，老闆問「現在到底怎樣？」沒人答得完整：分支卡在哪、PR 等誰審、CI 為何一直失敗、哪個 Agent 過載、哪個專案沒人維護——資訊散在每個倉庫裡。
