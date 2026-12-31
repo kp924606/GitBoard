@@ -6,15 +6,11 @@
 
 ![GitBoard 營運指揮中心](assets/board-1.svg)
 
-![GitBoard 指揮總覽](assets/board-3.svg)
 
-![GitBoard KPI 與制式分析](assets/board-2.svg)
 
 
 ## 功能頁面一覽
 
-### 營運指揮中心 — 大老闆一分鐘看懂全局
-![營運指揮中心](assets/page-command.svg)
 
 ### 營運總覽 — 交付走勢與預測
 ![營運總覽](assets/page-overview.svg)
