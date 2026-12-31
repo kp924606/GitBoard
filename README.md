@@ -4,6 +4,11 @@
 
 分支、PR、CI、Release 與 Agent 協作，一個儀表板全掌握。
 
+![License](https://img.shields.io/badge/license-MIT-green) ![Read-only](https://img.shields.io/badge/mode-read--only-blue) ![No build](https://img.shields.io/badge/setup-zero--build-orange) ![RWD](https://img.shields.io/badge/RWD-mobile%20ready-purple)
+
+> **30 秒體驗**：開啟 `index.html` 即可。**接真資料**：資料來源填唯讀 Token。**模型治理**：選配啟用，沒啟用不冒充 AI。
+
+
 ![GitBoard 營運指揮中心](assets/board-1.svg)
 
 
@@ -133,6 +138,26 @@ GitBoard 把全部專案拉到同一塊板上：**大老闆一分鐘看懂全局
 ## English Summary
 
 GitBoard is a read-only Git operations dashboard for bosses, managers, and engineers. It unifies branches, pull requests, CI, releases, and agent collaboration across repositories, with rule-based analytics by default and optional multi-model governance. Open `index.html` to try it instantly with simulated data.
+
+
+## 常見問題
+
+**會修改我的倉庫嗎？** 不會。全站唯讀，Token 只用於讀取，且只留分頁記憶體。
+
+**沒接 AI 模型能用嗎？** 能。制式分析引擎即時算健康度、負載、風險與調度建議；模型治理是選配。
+
+**支援哪些來源？** GitHub、GitLab、Gitea、Bitbucket 與本機 Git，來源清單可設置。
+
+**手機看得到嗎？** 能。RWD 單欄全寬，圖表可放大檢視與下載。
+
+## 路線圖
+
+- [x] 營運指揮中心、決策簡報、洞察預警、調度模擬
+- [x] 12 功能頁、全站連動、圖表標準、RWD
+- [x] 多來源唯讀接通、模型多組備援治理
+- [ ] Webhook 即時事件流
+- [ ] 每週老闆週報自動匯出排程
+- [ ] 電視牆模式
 
 ## 授權
 
