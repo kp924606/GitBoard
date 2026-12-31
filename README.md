@@ -14,6 +14,17 @@
 
 
 
+
+## 動態演示
+
+![GitBoard 動態演示](assets/demo.svg)
+
+### 手機版 — 隨時看全局
+![手機版](assets/page-mobile.svg)
+
+### 深色模式 — 夜間值班不刺眼
+![深色模式](assets/page-dark.svg)
+
 ## 功能頁面一覽
 
 
