@@ -10,6 +10,45 @@
 
 ![GitBoard KPI 與制式分析](assets/board-2.svg)
 
+
+## 功能頁面一覽
+
+### 營運指揮中心 — 大老闆一分鐘看懂全局
+![營運指揮中心](assets/page-command.svg)
+
+### 營運總覽 — 交付走勢與預測
+![營運總覽](assets/page-overview.svg)
+
+### 專案 — 12 個專案健康紅黃綠燈
+![專案](assets/page-projects.svg)
+
+### 團隊與 Agent — 誰過載、誰有空、怎麼分
+![團隊與 Agent](assets/page-team.svg)
+
+### Pull Request — 總量、成功率、審查等待
+![Pull Request](assets/page-pr.svg)
+
+### 分支與版本 — 歷史支線與 Release
+![分支與版本](assets/page-branch.svg)
+
+### CI / CD 與 Release — 成敗與一次通過率
+![CI / CD 與 Release](assets/page-ci.svg)
+
+### 安全與合規 — 漏洞與風險燈號
+![安全與合規](assets/page-security.svg)
+
+### 待處理 — 待決策清單與負責人
+![待處理](assets/page-todo.svg)
+
+### 資料來源 — 多來源唯讀接通
+![資料來源](assets/page-sources.svg)
+
+### 模型治理 — 多組模型備援與權限
+![模型治理](assets/page-model.svg)
+
+### 我的 — 個人待辦與偏好設定
+![我的](assets/page-mine.svg)
+
 ## 為什麼需要 GitBoard？
 
 專案一多，老闆問「現在到底怎樣？」沒人答得完整：分支卡在哪、PR 等誰審、CI 為何一直失敗、哪個 Agent 過載、哪個專案沒人維護——資訊散在每個倉庫裡。
