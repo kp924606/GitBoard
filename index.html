@@ -829,7 +829,7 @@ form .row{grid-template-columns:minmax(0,1fr)}
 <main>
   <header class="hero">
     <div class="hero-top">
-      <h1>午安，承廷</h1>
+      <h1>午安，使用者</h1>
       <p id="heroLine">本週 Merge <b class="num">336</b> 件（<b class="num">+5.7%</b>）· <b class="num">6</b> 件待您決策，其中 2 件急件，其餘 Agent 正在穩穩往前推。</p>
       <span class="status"><span class="num">資料截至 2026/12/31 14:06</span> · 來源 <b class="num" id="srcCountPill">4</b> · 專案 <b class="num" id="projCountPill">12</b></span>
     </div>
@@ -1080,7 +1080,7 @@ form .row{grid-template-columns:minmax(0,1fr)}
       <div class="card">
         <h3>近期 PR 明細｜截至 2026/12/31</h3>
         <div class="tblwrap"><table><thead><tr><th>PR</th><th>專案</th><th>作者</th><th>狀態</th><th>CI</th><th>等待</th></tr></thead><tbody id="prRows"></tbody></table></div>
-        <div class="detail" id="prRowDetail"><b>#1284 Agent 排程改為事件驅動</b>（project-alpha · Agent-Forge · 風險中）— Agent-Review 已初審通過，建議承廷親自看一眼再核准。</div>
+        <div class="detail" id="prRowDetail"><b>#1284 Agent 排程改為事件驅動</b>（project-alpha · Agent-Forge · 風險中）— Agent-Review 已初審通過，建議使用者親自看一眼再核准。</div>
       </div>
       <div class="card">
         <h3>PR 首次審查等待時間分佈（看審查卡多久）｜2026/12/01–2026/12/31</h3>
@@ -1422,21 +1422,21 @@ form .row{grid-template-columns:minmax(0,1fr)}
 /* ================= 資料層 ================= */
 var COLORS={blue:"#2f6fed",green:"#15965f",red:"#d64545",coral:"#e4572e",teal:"#0b9b84",amber:"#e39a12",violet:"#7c5cd6",ink:"#5b7183"};
 var PROJECTS=[
- {id:"manor",name:"project-alpha",src:"git-server.example.com",srcLabel:"內網 git-server.example.com · Gitea",url:"http://git-server.example.com:3000/ALPHA/project-alpha",lang:"Python",health:92,commits:558,prs:64,mergeRate:91,branches:18,worktrees:4,release:"v2.8.0",updated:"12/31 13:42",owner:"承廷 + Agent-Forge",risk:"低",desc:"AI 莊園主系統：Agent 排程、任務分派與資源調度核心。"},
+ {id:"manor",name:"project-alpha",src:"git-server.example.com",srcLabel:"內網 git-server.example.com · Gitea",url:"http://git-server.example.com:3000/ALPHA/project-alpha",lang:"Python",health:92,commits:558,prs:64,mergeRate:91,branches:18,worktrees:4,release:"v2.8.0",updated:"12/31 13:42",owner:"使用者 + Agent-Forge",risk:"低",desc:"AI 莊園主系統：Agent 排程、任務分派與資源調度核心。"},
  {id:"gitboard",name:"gitboard",src:"GitHub",srcLabel:"GitHub",url:"github.com/demo-user/gitboard",lang:"TypeScript",health:88,commits:393,prs:48,mergeRate:89,branches:9,worktrees:3,release:"v1.4.2",updated:"12/31 11:18",owner:"林小安 + Agent-Scribe",risk:"低",desc:"Git 管理儀表板前端：圖表與十功能頁。"},
  {id:"orch",name:"project-epsilon",src:"git-server.example.com",srcLabel:"內網 git-server.example.com · Gitea",url:"http://git-server.example.com:3000/ALPHA/project-epsilon",lang:"Python",health:84,commits:457,prs:57,mergeRate:86,branches:11,worktrees:5,release:"v3.1.0",updated:"12/31 10:05",owner:"陳大文 + Agent-Atlas",risk:"中",desc:"多 Agent 協作編排：交接協議、審查路由與額度調度。"},
  {id:"fab",name:"fab-simulator",src:"GitHub",srcLabel:"GitHub",url:"github.com/demo-user/fab-simulator",lang:"JavaScript",health:79,commits:303,prs:36,mergeRate:83,branches:8,worktrees:2,release:"v0.9.7",updated:"12/30 22:31",owner:"王小琪 + Agent-Forge",risk:"中",desc:"半導體廠一日遊戲：3D 場景與事件系統。"},
- {id:"island",name:"project-zeta",src:"GitHub",srcLabel:"GitHub",url:"github.com/demo-user/project-zeta",lang:"JavaScript",health:81,commits:346,prs:41,mergeRate:85,branches:10,worktrees:3,release:"v1.2.0",updated:"12/30 19:54",owner:"承廷 + Agent-Scribe",risk:"中",desc:"《不入諸國座，芯繫萬國心》3D 小島人生。"},
+ {id:"island",name:"project-zeta",src:"GitHub",srcLabel:"GitHub",url:"github.com/demo-user/project-zeta",lang:"JavaScript",health:81,commits:346,prs:41,mergeRate:85,branches:10,worktrees:3,release:"v1.2.0",updated:"12/30 19:54",owner:"使用者 + Agent-Scribe",risk:"中",desc:"《不入諸國座，芯繫萬國心》3D 小島人生。"},
  {id:"invest",name:"project-gamma",src:"GitLab",srcLabel:"GitLab",url:"gitlab.com/demo-user/project-gamma",lang:"Python",health:90,commits:262,prs:29,mergeRate:93,branches:6,worktrees:2,release:"v4.1.0",updated:"12/31 08:47",owner:"高志豪 + Agent-Test",risk:"低",desc:"台股企業儀表板：官方資料、評分模型與圖表。"},
  {id:"globalmap",name:"project-delta",src:"GitLab",srcLabel:"GitLab",url:"gitlab.com/demo-user/project-delta",lang:"JavaScript",health:86,commits:247,prs:27,mergeRate:88,branches:7,worktrees:2,release:"v9.1.0",updated:"12/31 07:30",owner:"林小安 + Agent-Atlas",risk:"低",desc:"全球版圖 · 因緣果報儀表板與每日研判。"},
  {id:"beta",name:"project-beta",src:"git-server.example.com",srcLabel:"內網 git-server.example.com · Gitea",url:"http://git-server.example.com:3000/ALPHA/project-beta",lang:"Python",health:74,commits:215,prs:24,mergeRate:79,branches:12,worktrees:3,release:"v0.3.9",updated:"12/30 17:12",owner:"王小琪 + Agent-Scribe",risk:"高",desc:"ÉLIA 每日新聞：吉祥物播報管線與儀表板操作錄製。"},
  {id:"gp",name:"gp-control",src:"git-server.example.com",srcLabel:"內網 git-server.example.com · Gitea",url:"http://git-server.example.com:3000/ALPHA/gp-control",lang:"Python",health:83,commits:179,prs:19,mergeRate:87,branches:5,worktrees:2,release:"v1.0.3",updated:"12/29 16:40",owner:"陳大文 + Agent-Review",risk:"中",desc:"國際客戶 GP 控管：化學物質文件擷取與對應稽核。"},
- {id:"book",name:"book-search",src:"本機",srcLabel:"本機 Git",url:"~/workspace/book-search",lang:"Python",health:77,commits:113,prs:8,mergeRate:100,branches:3,worktrees:1,release:"v0.5.0",updated:"12/28 21:03",owner:"承廷",risk:"低",desc:"絕版書搜尋紀錄：機構清單、回覆整合與跟進。"},
+ {id:"book",name:"book-search",src:"本機",srcLabel:"本機 Git",url:"~/workspace/book-search",lang:"Python",health:77,commits:113,prs:8,mergeRate:100,branches:3,worktrees:1,release:"v0.5.0",updated:"12/28 21:03",owner:"使用者",risk:"低",desc:"絕版書搜尋紀錄：機構清單、回覆整合與跟進。"},
  {id:"wits",name:"wits-portal",src:"GitLab",srcLabel:"GitLab",url:"gitlab.com/wits/wits-portal",lang:"C#",health:82,commits:200,prs:22,mergeRate:84,branches:8,worktrees:2,release:"v2.0.1",updated:"12/30 15:26",owner:"高志豪 + Agent-Ops",risk:"中",desc:"緯致科技內部入口與品牌升級站台。"},
- {id:"conductor",name:"ai-conductor",src:"本機",srcLabel:"本機 Git",url:"~/workspace/ai-conductor",lang:"TypeScript",health:80,commits:139,prs:14,mergeRate:86,branches:6,worktrees:2,release:"v0.7.2",updated:"12/27 20:15",owner:"承廷 + Agent-Atlas",risk:"低",desc:"AI 指揮者短影音與內容生產佇列。"}
+ {id:"conductor",name:"ai-conductor",src:"本機",srcLabel:"本機 Git",url:"~/workspace/ai-conductor",lang:"TypeScript",health:80,commits:139,prs:14,mergeRate:86,branches:6,worktrees:2,release:"v0.7.2",updated:"12/27 20:15",owner:"使用者 + Agent-Atlas",risk:"低",desc:"AI 指揮者短影音與內容生產佇列。"}
 ];
 var MEMBERS=[
- {id:"ct",name:"承廷",kind:"人",role:"Git 管理者 / 決策",color:"#e4572e",load:72,merged:38,review:64,tasks:"核准高風險 PR、資源調度、週報確認",status:"忙碌但可控",note:"審查量最高，建議把低風險核准下放 Agent-Review 初審。"},
+ {id:"ct",name:"使用者",kind:"人",role:"Git 管理者 / 決策",color:"#e4572e",load:72,merged:38,review:64,tasks:"核准高風險 PR、資源調度、週報確認",status:"忙碌但可控",note:"審查量最高，建議把低風險核准下放 Agent-Review 初審。"},
  {id:"an",name:"林小安",kind:"人",role:"前端工程師",color:"#2f6fed",load:64,merged:45,review:31,tasks:"gitboard 圖表、global-map 介面",status:"正常",note:"交付穩定，正在帶 Agent-Scribe 做圖表標準化。"},
  {id:"dw",name:"陳大文",kind:"人",role:"後端工程師",color:"#0b9b84",load:88,merged:52,review:28,tasks:"orchestrator 交接協議、gp-control 擷取",status:"過載",note:"負載 88%，建議把 gp-control 的核對工作交給 Agent-Test。"},
  {id:"kq",name:"王小琪",kind:"人",role:"全端工程師",color:"#7c5cd6",load:58,merged:39,review:22,tasks:"fab-simulator 事件、project-beta 動作",status:"正常",note:"跨兩個專案仍游刃有餘，可承接 beta 的嘴型同步。"},
@@ -2438,7 +2438,7 @@ var REPO={
   relVer:"v1.6.17",relDate:"3 週前",relTitle:"ALPHA AIOS",relNotes:"倉庫最新 Release（Latest）。其後主線持續整合已驗證的任務變更，尚未打新標籤。",
   readme:"示範專案 A 版（Vue 2 前端 + Python 後端）。\nAgent 在此排程、領任務、回報證據；所有變更先驗證、後整合，主線永遠可部署。\n啟動：`docker compose up` 後開 http://git-server.example.com:3000。",
   files:[[1,".agents","fix(agents): prioritize authorized delivery and stop redundant work","上週"],[1,".aios","feat(hygiene): reject tracked temporary artifacts","2 週前"],[1,".codex","refactor(agents): unify project skills and require browser evidence","2 週前"],[1,".cursor","fix(agents): prioritize authorized delivery and stop redundant work","上週"],[1,".githooks","fix: 更新提交前檢查腳本，移除對提交主旨的驗證限制","上個月"],[1,".github","Integrate verified task changes","上週"],[1,".superpowers","fix(openai): 完成 OpenAI 相容性測試與文件更新","上個月"],[1,"$O/license-book","fix 更新 .cursorignore 和 .gitignore 檔案，新增對環境變數檔案的忽略規則","上個月"],[1,"AI_python_backend","Bound stalled workflow preflight reads and skip oversized SSE previews safely","3 小時前"],[1,"build","feat(footer): show and copy the frontend Git commit for signed-in users","昨天"],[1,"config","feat(auth): add provider persistence and admin APIs","5 個月前"],[1,"data/etl","fix: 更新測試與配置以增強 ETL 功能與資料處理準確性","3 個月前"],[1,"docs","refactor(workflow): extract reusable workflow services and guard merge candidates","昨天"],[1,"logs","chore(repo): stop tracking runtime logs and temporary screenshots","5 個月前"],[0,"README.md","docs: 補上 Agent 領任務與證據回報流程","3 天前"],[0,"LICENSE","Initial release of the manor platform","1 年前"]],
-  commits:[["5066b0c066","Integrate verified task changes","Git integration","3 小時前","master",23,412,186],["9a41f2c81d","Bound stalled workflow preflight reads and skip oversized SSE previews safely","Agent-Forge","3 小時前","master",7,168,42],["c72e05b193","feat(footer): show and copy the frontend Git commit for signed-in users","林小安","昨天","master",4,96,18],["51bd90aa07","refactor(workflow): extract reusable workflow services and guard merge candidates","Agent-Atlas","昨天","develop",19,540,388],["e08d3f6b2a","fix(agents): prioritize authorized delivery and stop redundant work","承廷","上週","master",11,203,97]]},
+  commits:[["5066b0c066","Integrate verified task changes","Git integration","3 小時前","master",23,412,186],["9a41f2c81d","Bound stalled workflow preflight reads and skip oversized SSE previews safely","Agent-Forge","3 小時前","master",7,168,42],["c72e05b193","feat(footer): show and copy the frontend Git commit for signed-in users","林小安","昨天","master",4,96,18],["51bd90aa07","refactor(workflow): extract reusable workflow services and guard merge candidates","Agent-Atlas","昨天","develop",19,540,388],["e08d3f6b2a","fix(agents): prioritize authorized delivery and stop redundant work","使用者","上週","master",11,203,97]]},
  gitboard:{vis:"私有",def:"main",total:1286,tags:9,stars:3,forks:1,watch:4,prOpen:5,issues:8,actions:3,actionsOk:"最近一次成功 · 12/31 11:02",size:"86 MiB",license:"MIT",
   topics:["git","dashboard","charts","agent-ops"],langs:[["TypeScript",71.4],["CSS",16.2],["HTML",9.8],["其他",2.6]],
   relDate:"2026/12/31",relTitle:"Agent 指揮中心上線",relNotes:"三種角色視角、制式分析數據、調度模擬與一分鐘簡報；圖表標題全面自明化。",
@@ -2462,7 +2462,7 @@ var REPO={
   relDate:"2026/12/27",relTitle:"慧命地圖與副本轉場",relNotes:"39 位角色人生劇本族譜、場景內熱點觸發、副本街道場景與交通轉場。",
   readme:"《不入諸國座，芯繫萬國心》3D 小島人生。\n12 個月主線、39 位角色、117 個副本；每個決定都讓島民有反應。\n直接開 index.html 即可玩。",
   files:[[1,"src/island","feat(island): 台灣形狀 3D 小島與七區場景","3 天前"],[1,"src/story","feat(story): 慧命地圖族譜與改命路線","3 天前"],[1,"src/npc","feat(npc): 島民對話泡泡與場景反應","上週"],[1,"assets","chore: 節慶道具與音效","上週"],[0,"index.html","fix: 工具列提示不遮擋按鈕","12/30"],[0,"README.md","docs: 世界觀與玩法","2 週前"]],
-  commits:[["1f6a8d2e90","feat(story): 慧命地圖族譜看 39 人人生劇本","Agent-Scribe","12/30 19:54","main",13,734,210],["c83d05b7a4","feat(scene): 副本街道 NPC 名牌與熱點脈衝","承廷","12/29","main",8,402,96],["7a02e6f1d8","fix(i18n): 日文按鈕翻譯補齊","Agent-Scribe","12/28","main",5,164,58]]},
+  commits:[["1f6a8d2e90","feat(story): 慧命地圖族譜看 39 人人生劇本","Agent-Scribe","12/30 19:54","main",13,734,210],["c83d05b7a4","feat(scene): 副本街道 NPC 名牌與熱點脈衝","使用者","12/29","main",8,402,96],["7a02e6f1d8","fix(i18n): 日文按鈕翻譯補齊","Agent-Scribe","12/28","main",5,164,58]]},
  invest:{vis:"私有",def:"main",total:3105,tags:21,stars:2,forks:0,watch:3,prOpen:3,issues:6,actions:5,actionsOk:"最近一次成功 · 12/31 08:32",size:"2.4 GiB",license:"專有（內部使用）",
   topics:["taiwan-stocks","value-investing","official-data","dashboard"],langs:[["Python",64.8],["JavaScript",26.5],["HTML",6.1],["其他",2.6]],
   relDate:"2026/12/30",relTitle:"每日官方資料自動更新",relNotes:"TWSE／TPEx 官方資料平日自動重建；1,999 家上市櫃、60 個月月營收與季別財報全覆蓋。",
@@ -2492,7 +2492,7 @@ var REPO={
   relDate:"2026/12/28",relTitle:"機構結果整合",relNotes:"1,210 列詢問紀錄整合、回音率 22.0%、跟進清單 35 家；有書可買仍為 0，持續等待回覆。",
   readme:"絕版書搜尋紀錄。\n機構清單、回覆整合、購買管控與跟進清單；每一封回信都有著落。\n整理：`python reconcile.py`。",
   files:[[1,"records","chore: 機構回覆整合 1,210 列","3 天前"],[1,"followup","chore: 跟進清單更新 35 家","3 天前"],[1,"scripts","feat: Gmail 標籤與垃圾信救援","上週"],[0,"README.md","docs: 搜尋範圍與原則","2 週前"],[0,"reconcile.py","fix: 泛用回覆關鍵字比對","上週"]],
-  commits:[["e2b47a90c5","chore(records): 12/28 整理，回音率 22.0%","承廷","12/28 21:03","main",4,218,96],["7c05d3f8a1","feat(scripts): 垃圾信救援與標籤整理","Agent-Scribe","12/22","main",5,264,40]]},
+  commits:[["e2b47a90c5","chore(records): 12/28 整理，回音率 22.0%","使用者","12/28 21:03","main",4,218,96],["7c05d3f8a1","feat(scripts): 垃圾信救援與標籤整理","Agent-Scribe","12/22","main",5,264,40]]},
  wits:{vis:"私有",def:"main",total:1937,tags:10,stars:1,forks:0,watch:3,prOpen:4,issues:9,actions:3,actionsOk:"最近一次成功 · 12/30 15:01",size:"524 MiB",license:"專有（內部使用）",
   topics:["portal","brand","internal"],langs:[["C#",62.4],["TypeScript",24.8],["CSS",8.1],["其他",4.7]],
   relDate:"2026/12/20",relTitle:"品牌升級站台",relNotes:"緯致科技品牌升級入口上線；內部文件與公告整合單一入口。",
@@ -2504,7 +2504,7 @@ var REPO={
   relDate:"2026/12/27",relTitle:"找書影片公開",relNotes:"LinkedIn 科技類 5 支佇列第一支已公開；其餘等額度重置後做真 AI 動態版。",
   readme:"AI 指揮者短影音與內容生產佇列。\n14 支影片佇列、確認後才排程上傳；畫面酷炫、似 3D 立體在眼前上演。\n佇列見 queue.md。",
   files:[[1,"queue","chore: 14 支影片佇列與確認狀態","4 天前"],[1,"render","feat(render): 程式動畫版渲染管線","上週"],[1,"scripts","feat: 旁白與字幕同步","上週"],[0,"README.md","docs: 製作原則與確認流程","2 週前"],[0,"queue.md","chore: 第 2 支等額度重置","4 天前"]],
-  commits:[["b6e18f4a90","chore(queue): 第 1 支找書影片公開紀錄","承廷","12/27 20:15","main",3,96,28],["28d5a7c1e3","feat(render): 轉場整合與結尾收緊","Agent-Atlas","12/26","main",6,284,112]]}
+  commits:[["b6e18f4a90","chore(queue): 第 1 支找書影片公開紀錄","使用者","12/27 20:15","main",3,96,28],["28d5a7c1e3","feat(render): 轉場整合與結尾收緊","Agent-Atlas","12/26","main",6,284,112]]}
 };
 function repoOf(p){return REPO[p.id]||REPO.manor}
 var FOLDER_SVG='<svg viewBox="0 0 24 24" fill="#5b9bd5" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>';
@@ -2695,7 +2695,7 @@ function selectMember(id){
   $("mbTodo").addEventListener("click",function(){showPage("todo",0)});
 }
 function renderMatrix(){
-  var names=["承廷","林小安","陳大文","Agent-Forge","Agent-Atlas","Agent-Review"];
+  var names=["使用者","林小安","陳大文","Agent-Forge","Agent-Atlas","Agent-Review"];
   var M=[[0,18,14,22,16,9],[12,0,10,26,14,21],[16,9,0,19,24,18],[8,15,11,0,31,42],[11,13,22,28,0,35],[24,19,17,46,38,0]]
     .map(function(row){return row.map(function(v){return v?Math.max(1,Math.round(v*scopeFactor())):0})});
   var html='<table class="matrix"><thead><tr><th>審查 ↓ / 作者 →</th>'+names.map(function(n){return "<th>"+esc(n)+"</th>"}).join("")+"</tr></thead><tbody>";
@@ -2712,7 +2712,7 @@ function renderMatrix(){
 
 /* ---------- Pull Request ---------- */
 var PRS=[
- {id:"#1284",title:"Agent 排程改為事件驅動",proj:"project-alpha",author:"Agent-Forge",status:"待審查",ci:"通過",wait:"2.1 小時",risk:"中",note:"改動排程核心，Agent-Review 已初審通過，建議承廷親自看一眼再核准。"},
+ {id:"#1284",title:"Agent 排程改為事件驅動",proj:"project-alpha",author:"Agent-Forge",status:"待審查",ci:"通過",wait:"2.1 小時",risk:"中",note:"改動排程核心，Agent-Review 已初審通過，建議使用者親自看一眼再核准。"},
  {id:"#1281",title:"圖表圖例切換與總計圖標準化",proj:"gitboard",author:"Agent-Scribe",status:"已合併",ci:"通過",wait:"—",risk:"低",note:"十頁圖表統一標準，合併後無回歸。"},
  {id:"#1279",title:"交接協議加入額度預警",proj:"project-epsilon",author:"陳大文",status:"待審查",ci:"通過",wait:"5.4 小時",risk:"中",note:"額度預警門檻需要決策：80% 還是 85% 觸發。"},
  {id:"#1276",title:"嘴型同步影格對齊修正",proj:"project-beta",author:"王小琪",status:"CI 失敗",ci:"失敗",wait:"1.2 天",risk:"高",note:"測試不穩定，Agent-Test 已定位，待核准跳過該測試先發布。"},
@@ -2829,7 +2829,7 @@ function genBranchHistory(p){
     }
   });
   for(var t2=new Date("2025-03-03T00:00:00").getTime();t2<new Date("2026-12-01T00:00:00").getTime();t2+=Math.floor(74+rnd()*30)*DAY){
-    nodes.push({t:t2,lane:0,fromLane:1,type:"Merge",label:"Merge develop",who:"承廷",msg:"將 develop 合併進 main，準備發布。"});
+    nodes.push({t:t2,lane:0,fromLane:1,type:"Merge",label:"Merge develop",who:"使用者",msg:"將 develop 合併進 main，準備發布。"});
   }
   /* Release tags on main */
   var tagDates=["2025-02-14","2025-05-09","2025-08-22","2025-11-14","2026-02-13","2026-05-15","2026-08-21","2026-11-20"];
@@ -3071,7 +3071,7 @@ function renderBranches(){
   $("branchRows").querySelectorAll("[data-br]").forEach(function(r){r.addEventListener("click",function(){var b=bs[+r.dataset.br];
     $("branchRowDetail").innerHTML="<b class='mono'>"+esc(b.name)+"</b> 領先主線 "+b.ahead+"、落後 "+b.behind+"，負責 "+esc(b.owner)+"。"+(b.status.indexOf("閒置")===0?"已閒置 19 天，建議決定合併或刪除，避免殭屍分支累積。":b.status==="已合併待刪"?"已合併完成，可以安全刪除。":b.status==="待合併"?"已準備好，等審查核准即可合併。":"進行順利，不需介入。")})});
   $("branchRowDetail").innerHTML="<b class='mono'>experiment/new-scene</b> 已閒置 19 天（領先 31、落後 42），建議決定合併或刪除。";
-  var wts=[["主工作樹","main","承廷","乾淨"],["wt-forge","feature/agent-scheduling","Agent-Forge","3 個未提交"],["wt-scribe","feature/chart-standards","Agent-Scribe","乾淨"],["wt-test","fix/ci-flaky-test","Agent-Test","1 個未提交"]].slice(0,Math.max(2,p.worktrees));
+  var wts=[["主工作樹","main","使用者","乾淨"],["wt-forge","feature/agent-scheduling","Agent-Forge","3 個未提交"],["wt-scribe","feature/chart-standards","Agent-Scribe","乾淨"],["wt-test","fix/ci-flaky-test","Agent-Test","1 個未提交"]].slice(0,Math.max(2,p.worktrees));
   $("worktreeList").innerHTML=wts.map(function(w,i){return '<button class="member" data-wt="'+i+'"><span class="avatar" style="background:'+[COLORS.green,COLORS.coral,COLORS.teal,COLORS.amber][i]+'">🌿</span><span style="flex:1"><b class="mono">'+esc(w[0])+'</b><br><span class="muted" style="font-size:13px">'+esc(w[1])+' · '+esc(w[2])+'</span></span><span class="tag '+(w[3]==="乾淨"?"green":"amber")+'">'+w[3]+'</span></button>'}).join("");
   $("worktreeList").querySelectorAll("[data-wt]").forEach(function(b){b.addEventListener("click",function(){var w=wts[+b.dataset.wt];
     openDetail("工作樹 "+w[0],"分支 "+w[1]+" · 使用者 "+w[2]+" · 狀態 "+w[3],
@@ -3182,10 +3182,10 @@ function renderSecurity(){
 
 /* ---------- 待處理 ---------- */
 var TODOS=[
- {id:1,type:"urgent",title:"核准 project-beta 跳過不穩定測試先發布 v0.4.0",meta:"CI 連續失敗 3 次 · Agent-Test 已定位影格對齊問題 · 建議：核准，修復排下週",who:"承廷",done:false},
- {id:2,type:"urgent",title:"嚴重漏洞修復 PR #1286 待核准",meta:"gitboard 相依套件 CVE · Agent-Review 初審通過 · 建議：立即核准",who:"承廷",done:false},
- {id:3,type:"review",title:"PR #1284 排程事件驅動待審查",meta:"project-alpha · Agent-Forge · 已等 2.1 小時 · 風險中",who:"承廷",done:false},
- {id:4,type:"review",title:"PR #1279 額度預警門檻決策",meta:"project-epsilon · 陳大文 · 80% 或 85% 觸發，等您一句話",who:"承廷",done:false},
+ {id:1,type:"urgent",title:"核准 project-beta 跳過不穩定測試先發布 v0.4.0",meta:"CI 連續失敗 3 次 · Agent-Test 已定位影格對齊問題 · 建議：核准，修復排下週",who:"使用者",done:false},
+ {id:2,type:"urgent",title:"嚴重漏洞修復 PR #1286 待核准",meta:"gitboard 相依套件 CVE · Agent-Review 初審通過 · 建議：立即核准",who:"使用者",done:false},
+ {id:3,type:"review",title:"PR #1284 排程事件驅動待審查",meta:"project-alpha · Agent-Forge · 已等 2.1 小時 · 風險中",who:"使用者",done:false},
+ {id:4,type:"review",title:"PR #1279 額度預警門檻決策",meta:"project-epsilon · 陳大文 · 80% 或 85% 觸發，等您一句話",who:"使用者",done:false},
  {id:5,type:"agent",title:"Agent-Forge 請示：新任務分派",meta:"負載 91% · 建議分給 Agent-Atlas（66%）與 Agent-Ops（23%）",who:"Agent-Atlas",done:false},
  {id:6,type:"agent",title:"Agent-Ops 報告：git-server.example.com 磁碟 78%",meta:"建議下月擴容或清理舊 Artifact · 不急，但要排進計畫",who:"Agent-Ops",done:false},
  {id:7,type:"review",title:"experiment/new-scene 分支去留",meta:"project-zeta · 閒置 19 天 · 合併或刪除，請決定",who:"王小琪",done:true}
@@ -3218,7 +3218,7 @@ function renderTodo(){
     toast(t.done?"已完成："+t.title:"已重新開啟："+t.title);renderAll()})});
   $("todoList").querySelectorAll("[data-assign]").forEach(function(b){b.addEventListener("click",function(){
     var t=TODOS.filter(function(x){return x.id===+b.dataset.assign})[0];
-    var pool=["承廷","林小安","陳大文","王小琪","Agent-Atlas","Agent-Ops"];
+    var pool=["使用者","林小安","陳大文","王小琪","Agent-Atlas","Agent-Ops"];
     t.who=pool[(pool.indexOf(t.who)+1)%pool.length];
     toast("已指派給 "+t.who+"（再點一次換下一位）");renderTodo()})});
   var todoItems=[["急件",COLORS.red,open.filter(function(t){return t.type==="urgent"}).length,"urgent"],

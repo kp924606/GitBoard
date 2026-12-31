@@ -4,7 +4,11 @@
 
 分支、PR、CI、Release 與 Agent 協作，一個儀表板全掌握。
 
-![GitBoard 儀表板](assets/board-preview.svg)
+![GitBoard 營運指揮中心](assets/board-1.jpg)
+
+![GitBoard 指揮總覽](assets/board-3.jpg)
+
+![GitBoard KPI 與制式分析](assets/board-2.jpg)
 
 ## 為什麼需要 GitBoard？
 
