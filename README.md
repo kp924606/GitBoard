@@ -100,6 +100,40 @@ GitBoard 把全部專案拉到同一塊板上：**大老闆一分鐘看懂全局
 - [SA 系統分析](docs/SA.md)
 - [SD 系統設計](docs/SD.md)
 
+
+## 架構一圖看懂
+
+![GitBoard 架構](assets/architecture.svg)
+
+## 為什麼不是再開一個 GitHub 分頁？
+
+| 問題 | 原生介面 | GitBoard |
+|---|---|---|
+| 12 個專案誰最危險？ | 逐個倉庫點開看 | 健康度紅黃綠燈一屏排序 |
+| PR 卡在誰手上？ | 逐專案翻清單 | 審查等待排行＋卡點明細 |
+| Agent 誰過載？ | 看不到 | 負載圖＋調度模擬即時算 |
+| 老闆要一句結論 | 開會追進度 | 一分鐘決策簡報自動播放 |
+| 沒接模型會不會假裝 AI？ | — | 制式分析如實標示，啟用模型才問答 |
+
+## 快速開始（30 秒）
+
+1. 下載或 clone 本倉庫
+2. 瀏覽器開啟 `index.html`，立即體驗完整儀表板（模擬數據，代號呈現）
+3. 接真資料：到「資料來源」填倉庫與唯讀 Token，預覽後套用；Token 只留分頁記憶體
+4. 選配：到「模型治理」設置語言模型並啟用，開啟自然語言問答與模型研判
+
+## 設計原則
+
+- **唯讀優先**：只看不改，永不修改倉庫設定
+- **如實區分**：制式分析不冒充 AI，模型失敗如實顯示並自動降級
+- **圖表標準**：圖例切換、每點數值、單一總計同型圖、期間明標、可放大下載
+- **全站連動**：範圍／粒度／執行者一切換，所有數字同步
+- **模組化設定驅動**：換來源、換專案只改設定，不改核心
+
+## English Summary
+
+GitBoard is a read-only Git operations dashboard for bosses, managers, and engineers. It unifies branches, pull requests, CI, releases, and agent collaboration across repositories, with rule-based analytics by default and optional multi-model governance. Open `index.html` to try it instantly with simulated data.
+
 ## 授權
 
 MIT
