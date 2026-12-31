@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2a4a"/><stop offset="1" stop-color="#123f6e"/></linearGradient>
+<linearGradient id="o" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff7a3d"/><stop offset="1" stop-color="#ffb03d"/></linearGradient></defs>
+<rect width="1200" height="675" fill="#eef3f8"/>
+<rect x="0" y="0" width="250" height="675" fill="url(#g)"/>
+<text x="36" y="70" font-size="34" font-weight="800" fill="#fff" font-family="sans-serif">GitBoard</text>
+<rect x="30" y="105" width="190" height="52" rx="16" fill="url(#o)"/><text x="52" y="139" font-size="20" fill="#fff" font-family="sans-serif">營運指揮中心</text>
+<g font-size="19" fill="#cfe0f2" font-family="sans-serif"><text x="52" y="205">專案總覽</text><text x="52" y="255">團隊與 Agent</text><text x="52" y="305">Pull Request</text><text x="52" y="355">分支與版本</text><text x="52" y="405">CI / CD</text><text x="52" y="455">安全與合規</text><text x="52" y="505">資料來源</text><text x="52" y="555">模型治理</text></g>
+<text x="290" y="70" font-size="30" font-weight="800" fill="#102a43" font-family="sans-serif">一眼看懂所有專案的健康與進度</text>
+<g font-family="sans-serif">
+<rect x="290" y="100" width="200" height="120" rx="20" fill="#fff"/><text x="315" y="145" font-size="18" fill="#5b7186">進行中專案</text><text x="315" y="195" font-size="44" font-weight="800" fill="#102a43">12</text>
+<rect x="515" y="100" width="200" height="120" rx="20" fill="#fff"/><text x="540" y="145" font-size="18" fill="#5b7186">本週交付</text><text x="540" y="195" font-size="44" font-weight="800" fill="#0a8a5f">86</text>
+<rect x="740" y="100" width="200" height="120" rx="20" fill="#fff"/><text x="765" y="145" font-size="18" fill="#5b7186">待審 PR</text><text x="765" y="195" font-size="44" font-weight="800" fill="#e06a1b">23</text>
+<rect x="965" y="100" width="200" height="120" rx="20" fill="#fff"/><text x="990" y="145" font-size="18" fill="#5b7186">CI 通過率</text><text x="990" y="195" font-size="44" font-weight="800" fill="#2456c8">94%</text>
+<rect x="290" y="250" width="875" height="300" rx="20" fill="#fff"/>
+<text x="320" y="295" font-size="21" font-weight="700" fill="#102a43">每月 Commit 件數與合併率</text>
+<g fill="#2456c8"><rect x="350" y="430" width="58" height="80" rx="8"/><rect x="455" y="405" width="58" height="105" rx="8"/><rect x="560" y="380" width="58" height="130" rx="8"/><rect x="665" y="350" width="58" height="160" rx="8"/><rect x="770" y="330" width="58" height="180" rx="8"/><rect x="875" y="310" width="58" height="200" rx="8"/><rect x="980" y="295" width="58" height="215" rx="8"/></g>
+<polyline points="379,420 484,395 589,368 694,340 799,322 904,305 1009,292" fill="none" stroke="#ff6a2a" stroke-width="5" stroke-linecap="round"/>
+<g fill="#ff6a2a"><circle cx="379" cy="420" r="8"/><circle cx="589" cy="368" r="8"/><circle cx="799" cy="322" r="8"/><circle cx="1009" cy="292" r="8"/></g>
+<rect x="290" y="580" width="875" height="62" rx="18" fill="#fff3ea"/><text x="320" y="620" font-size="20" fill="#8a4a12">制式分析打底 · 模型治理選配 · 大老闆一分鐘看懂全局</text>
+</g></svg>
